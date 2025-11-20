@@ -1,0 +1,78 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Bill</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        margin: 40px;
+        }
+        .table{
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #eee;
+        }
+            table{
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        }
+        .text-right{
+            text-align: right;
+    }
+    .total-row{
+        font-weight: bold;
+    }
+    </style>
+</head>
+<br><br><br><br><br><br><br>
+<body>
+
+    <div class="table">
+        <h2> Invoice Bill</h2>
+        <p><strong>Invoice No:</strong> 001</p>
+        <strong>Date:</strong> 20 Nov 2025<br>
+        <strong>Bill To:</strong> Srinivasan</p>
+
+        <table border="1px">
+            <tr>
+                 <th>No</th>
+                 <th>Description</th>
+                 <th>Qty</th>
+                 <th>Unit Price</th>
+                 <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Web Design Service</td>
+                <td>2</td>
+                <td class="text-right">$1500</td>
+                <td class="text-right">$3000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Hosting (1 Year)</td>
+                <td>1</td>
+                <td class="text-right">$800</td>
+                <td class="text-right">$800</td>
+            </tr>
+
+            <tr class="total-row">
+            <td colspan="4" class="text-right">Tax (18%)</td>
+            <td class="text-right">₹1200</td>
+        </tr>
+
+        <tr class="total-row">
+            <td colspan="4" class="text-right">Total</td>
+            <td class="text-right">₹5000</td>
+        </tr>
+        </table>
+        <p><strong>Payment Method:</strong>Bank Transfer <br>
+        <strong>Note:</strong>Thank You For Your Business
+        </p>
+    </div>
+</body>
+</html>
